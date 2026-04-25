@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pkl
+*.pkl_RF
+.ipynb_checkpoints/
+.DS_Store
